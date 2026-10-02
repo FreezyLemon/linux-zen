@@ -1,6 +1,6 @@
 # Maintainer: Jan Alexander Steffens (heftig) <heftig@archlinux.org>
 
-pkgbase=linux-zen-custom
+pkgbase=linux-zen-tiny
 pkgver=7.3.8.zen1
 pkgrel=1
 pkgdesc='Linux ZEN'
@@ -55,7 +55,7 @@ b2sums=('5873e9fbacb6f5e5e8fbea280bd0372bc3b4dfd532716ec64910fda23191e7890e9b63e
         'SKIP'
         '949c66f779d618f53439325abf8b5321aa5d4f39f11111cd14f5f225afc0e3fb5416664ca94754112f871fff4e8d72122df0cad4f78579e764efcad5bdc070fa'
         'SKIP')
-b2sums_x86_64=('c76b901033a04288a633cdb5461db70bbcde9209e5e2418f370b4ac61575d13b6254376c6253315462aac8549180ff47d10fd1f633e2a9b4e6ffd3c14fd58299')
+b2sums_x86_64=('ef0c1c6043330a0bbb875b08184c4a2eccad7ade384c122554fd256bce68147e857821f8d9280b3b4b08987664f803100efaaf3a4998dbbd6995eaeaa96edc63')
 
 # https://www.kernel.org/pub/linux/kernel/v7.x/sha256sums.asc
 sha256sums=('92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec'
